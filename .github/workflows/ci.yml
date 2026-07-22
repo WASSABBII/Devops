@@ -19,7 +19,7 @@ jobs:
           cd ci-demo
           node test.js
   cd:
-    needs: test
+    needs: ci
     runs-on: ubuntu-latest
     steps: 
       
