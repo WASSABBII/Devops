@@ -18,3 +18,16 @@ jobs:
         run: |
           cd ci-demo
           node test.js
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    steps: 
+      
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: Deploy step 
+        run: | 
+          echo "Тесты прошли успешно, начинаем деплой..."
+          echo "Деплой завершён!" 
+         
