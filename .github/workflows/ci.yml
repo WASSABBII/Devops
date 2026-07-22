@@ -3,7 +3,7 @@ name: Nurgali ci piplane
 on: [push]
   
 jobs:
-  test:
+  ci:
     runs-on: ubuntu-latest
     steps:
       - name: Checout code 
@@ -18,7 +18,7 @@ jobs:
         run: |
           cd ci-demo
           node test.js
-  deploy:
+  cd:
     needs: test
     runs-on: ubuntu-latest
     steps: 
